@@ -1,0 +1,21 @@
+body {
+    padding-top: 70px; /* Ajuste selon la hauteur du menu */
+    background-color: #f8f9fa; /* Arrière-plan léger */
+}
+
+.navbar {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
